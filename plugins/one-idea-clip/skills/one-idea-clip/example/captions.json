@@ -1,0 +1,9 @@
+{
+  "title": "When a try fails",
+  "captions": [
+    { "from": 0.0, "to": 1.8, "text": "Ring that bell!" },
+    { "from": 1.8, "to": 3.6, "text": "Too low..." },
+    { "from": 3.6, "to": 5.2, "text": "Try another\nway" },
+    { "from": 5.2, "to": 7.0, "text": "Ding!" }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "put-it-back",
+  "author": {
+    "name": "kingdomforge"
+  },
+  "version": "0.1.0",
+  "description": "Keeps a plain copy of your files before Claude changes them, with a button that puts them back",
+  "types": "./types/index.d.ts",
+  "license": "MIT",
+  "engines": {
+    "claude-code": ">=2.1.354"
+  }
+}

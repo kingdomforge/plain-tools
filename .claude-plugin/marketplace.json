@@ -1,0 +1,34 @@
+{
+  "name": "plain-tools",
+  "description": "Small tools for people who use Claude and do not code",
+  "owner": {
+    "name": "kingdomforge"
+  },
+  "plugins": [
+    {
+      "name": "test-the-fit",
+      "source": "./plugins/test-the-fit",
+      "description": "Before you print or cut a whole thing, Claude has you test the part that must fit, then corrects the size"
+    },
+    {
+      "name": "bring-my-old-helper",
+      "source": "./plugins/bring-my-old-helper",
+      "description": "Rebuilds your old ChatGPT helper (a custom GPT) as a helper that works in Claude, one question at a time"
+    },
+    {
+      "name": "put-it-back",
+      "source": "./plugins/put-it-back",
+      "description": "Keeps a plain copy of your files before Claude changes them, with a button that puts them back"
+    },
+    {
+      "name": "cube-buddy",
+      "source": "./plugins/cube-buddy",
+      "description": "A small animated cube for the Code tab of the Claude desktop app that shows what Claude is doing, and says afterwards what was checked"
+    },
+    {
+      "name": "one-idea-clip",
+      "source": "./plugins/one-idea-clip",
+      "description": "Makes a short upright video about one idea with Blender, a free 3D program on your own computer"
+    }
+  ]
+}

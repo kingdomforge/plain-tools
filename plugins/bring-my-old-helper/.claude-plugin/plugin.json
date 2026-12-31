@@ -1,0 +1,9 @@
+{
+  "name": "bring-my-old-helper",
+  "version": "0.1.0",
+  "description": "Rebuilds your old ChatGPT helper (a custom GPT) as a helper that works in Claude, one question at a time",
+  "author": {
+    "name": "kingdomforge"
+  },
+  "license": "MIT"
+}

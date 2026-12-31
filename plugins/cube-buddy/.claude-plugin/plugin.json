@@ -1,0 +1,14 @@
+{
+  "name": "cube-buddy",
+  "author": {
+    "name": "kingdomforge"
+  },
+  "version": "0.9.0",
+  "description": "A small animated cube for the Code tab of the Claude desktop app that shows what Claude is doing, and says afterwards what was checked",
+  "types": "./types/index.d.ts",
+  "license": "MIT",
+  "engines": {
+    "claude-code": ">=2.1.354"
+  },
+  "icon": "./icon.png"
+}

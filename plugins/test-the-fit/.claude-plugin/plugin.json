@@ -1,0 +1,9 @@
+{
+  "name": "test-the-fit",
+  "version": "0.1.0",
+  "description": "Before you print or cut a whole thing, Claude has you test the part that must fit, then corrects the size",
+  "author": {
+    "name": "kingdomforge"
+  },
+  "license": "MIT"
+}

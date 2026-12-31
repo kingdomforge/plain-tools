@@ -1,0 +1,9 @@
+{
+  "name": "one-idea-clip",
+  "version": "0.1.0",
+  "description": "Makes a short upright video about one idea with Blender, a free 3D program on your own computer",
+  "author": {
+    "name": "kingdomforge"
+  },
+  "license": "MIT"
+}
